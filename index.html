@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🎂🎂¡Feliz cumpleaños! 🎂🎂 </title>
+    <!-- Google Fonts & Librerías -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <!-- Swiper CSS (carrusel moderno) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+
+<!-- VENTANA 1: TORTA CON IMAGEN BONITA + CONTADOR (horas, minutos, segundos) -->
+<div id="window1" class="window">
+    <div class="window-content">
+        <h2>🎂🎂🎂🎂🎂🎂</h2>
+        <div class="cake-image-container" id="cakeClickArea">
+            <!-- Imagen de torta con velitas encendidas (imagen real de internet, bonita y festiva) -->
+            <img id="cakeImage" class="cake-img pulsing-img" 
+                 src="fts/torta.png" 
+                 alt="Torta de Cumpleaños con Velitas"
+                 onerror="this.onerror=null; this.src='https://cdn.pixabay.com/photo/2016/11/29/08/41/birthday-1868487_640.jpg';">
+        </div>
+        <div class="countdown-card">
+            <div class="timer-box" id="countdownDisplay">--:--:--</div>
+        </div>
+        <div class="info-text">
+            💖 <strong>con amor</strong> 💖<br>
+⏳ Faltan <strong id="timeDescription">unas horas</strong> para el <strong>Dia que nacia la mujer mas bella </strong>            🕯️ Haz clic en la torta <strong>CUANDO LLEGUE A 00:00:00</strong> para revelar la sorpresa
+        </div>
+        <p style="font-size: 0.7rem; margin-top: 12px; opacity: 0.7;">✨ Cuenta regresiva en tiempo real ✨</p>
+    </div>
+</div>
+
+<!-- VENTANA 2: CARRUSEL + MÚSICA AUTOMÁTICA -->
+<div id="window2" class="window hidden">
+    <div class="window-content" style="max-width: 700px;">
+        <h2>✨ Momentos ✨</h2>
+        <div class="carousel-area">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper" id="carouselImages">
+                    <!-- Imágenes de ejemplo (temática celebración) -->
+                    <div class="swiper-slide"><img src="fts/f1.jpeg" alt="Celebración"></div>
+                    <div class="swiper-slide"><img src="fts/f2.jpeg" alt="Atardecer"></div>
+                    <div class="swiper-slide"><img src="fts/f3.jpg" alt="Globos"></div>
+                    <div class="swiper-slide"><img src="fts/f4.jpeg" alt="Fiesta"></div>
+                    <div class="swiper-slide"><img src="fts/f5.jpeg" alt="Aventura"></div>
+                    <div class="swiper-slide"><img src="fts/f6.jpeg" alt="Celebración"></div>
+                    <div class="swiper-slide"><img src="fts/f7.jpeg" alt="Atardecer"></div>
+                    <div class="swiper-slide"><img src="fts/f8.jpeg" alt="Globos"></div>
+                    <div class="swiper-slide"><img src="fts/f9.jpeg" alt="Fiesta"></div>
+                    <div class="swiper-slide"><img src="fts/f10.jpeg" alt="Aventura"></div>
+                  <div class="swiper-slide"><img src="fts/f11.jpeg" alt="Celebración"></div>
+                    <div class="swiper-slide"><img src="fts/f12.jpeg" alt="Atardecer"></div>
+                    <div class="swiper-slide"><img src="fts/f13.jpeg" alt="Globos"></div>
+
+
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+        <div class="music-control">
+            <span>🎵</span>
+            <button id="playMusicBtn" class="music-btn">▶ Reproducir</button>
+            <button id="pauseMusicBtn" class="music-btn">⏸ Pausar</button>
+        </div>
+        <button class="close-win" id="goToLetterBtn">📖 Leer Carta Especial →</button>
+    </div>
+</div>
+
+<!-- VENTANA 3: CARTA CON MENSAJE HERMOSO -->
+<div id="window3" class="window hidden">
+    <div class="window-content letter-card">
+        <h2>💌 Para la dueña de esta corazon y mi webo 💌</h2>
+        <p>
+            Hoy es un dia muy especial para ti mi Warmy espero la pases bonito.que cada  momentos , y que cada chispa ilumine los momentos que hemos compartido.<br><br>
+            Esta torta late con el mismo entusiasmo con que late mi corazón al pensar en tu sonrisa. 
+            La cuenta regresiva nos recuerda que el tiempo es valioso, y cada segundo que pasa es una oportunidad para celebrarte.TE AMO MUCHO MI DALIA
+            <br><br>
+            Que este carrusel de imágenes sea un viaje por nuestros recuerdos más brillantes,
+             y la musica que suena te envuelva como un abrazo eterno. Eres luz, eres alegría, 
+             eres la razón por la que la vida sabe a fiesta.<br><br>
+            <strong>🌸 ¡Feliz cumpleaños, mi Renegoncita...! 🌸</strong><br>
+            Que todos tus deseos se hagan realidad, porque te los mereces más que nadie.<br><br>
+            Con cariño infinito,<br>
+            <span style="font-size: 1.3rem;">✨ Tu Marido Roger ✨</span>
+        </p>
+        <button class="close-win" id="closeAllBtn">🎉 Cerrar y celebrar 🎉</button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script defer src="script.js"></script>
+</body>
+</html>

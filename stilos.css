@@ -1,0 +1,215 @@
+  
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #1e1a2f 0%, #2a1e3c 50%, #1b1428 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Ventanas Modales */
+        .window {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.88);
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            transition: opacity 0.4s ease, visibility 0.4s;
+        }
+
+        .window.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .window-content {
+            background: linear-gradient(145deg, #fffaf2, #fff3e4);
+            border-radius: 70px 70px 60px 60px;
+            max-width: 600px;
+            width: 90%;
+            padding: 35px 25px 45px;
+            text-align: center;
+            box-shadow: 0 40px 55px rgba(0,0,0,0.5), inset 0 1px 4px rgba(255,245,215,0.9);
+            border: 1px solid #ffdab9;
+            animation: fadeWin 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        @keyframes fadeWin {
+            from { transform: scale(0.9) rotate(-1deg); opacity: 0; }
+            to { transform: scale(1) rotate(0); opacity: 1; }
+        }
+
+        h2 {
+            color: #100f0f;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 0 #ffd9a5;
+            font-size: 1.9rem;
+        }
+
+        /* Contenedor de la imagen de torta */
+        .cake-image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            margin: 15px 0 25px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .cake-img {
+            width: 280px;
+            height: auto;
+            max-width: 85%;
+            filter: drop-shadow(0 20px 25px rgba(0,0,0,0.3));
+            transition: all 0.2s;
+            border-radius: 30px;
+            pointer-events: auto;
+        }
+
+        /* EFECTO PALPITANTE (heartbeat) */
+        .pulsing-img {
+            animation: heartbeat 0.7s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Contador de tiempo estilo elegante */
+        .countdown-card {
+            background: #2d1f2c;
+            border-radius: 60px;
+            padding: 10px 20px;
+            margin: 20px auto;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,200,0.2);
+        }
+
+        .timer-box {
+            font-family: 'Courier New', 'Fira Mono', monospace;
+            font-size: 2.6rem;
+            font-weight: 800;
+            letter-spacing: 6px;
+            color: #ffefb9;
+            text-shadow: 0 0 8px #ff984f, 0 2px 0 #632c1a;
+            background: #1e121f;
+            padding: 12px 25px;
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        .info-text {
+            background: #ffeedd88;
+            backdrop-filter: blur(4px);
+            border-radius: 50px;
+            padding: 8px 16px;
+            font-weight: 600;
+            color: #100f0f;
+            margin-top: 18px;
+            font-size: 0.9rem;
+        }
+
+        /* Botones y estilos genéricos */
+        .close-win, .music-btn, .nav-btn {
+            background: #982bcd;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.2s;
+            color: white;
+            font-family: inherit;
+            box-shadow: 0 4px 0 #8b3c0c;
+        }
+
+        .close-win:active, .music-btn:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px 0 #8b3c0c;
+        }
+
+        /* Carrusel */
+        .carousel-area {
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        .swiper {
+            width: 100%;
+            height: 280px;
+            border-radius: 40px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 40px;
+        }
+
+        .music-control {
+            background: #f7e5d2;
+            border-radius: 60px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin: 15px 0 20px;
+        }
+
+        /* Carta */
+        .letter-card {
+            background: #fffaf0;
+            border-radius: 55px;
+            padding: 30px 28px;
+            max-height: 85vh;
+            overflow-y: auto;
+            text-align: left;
+            border: 2px solid #ffcd94;
+        }
+
+        .letter-card h2 {
+            border-left: 10px solid #ff9666;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .letter-card p {
+            font-size: 1.2rem;
+            line-height: 1.65;
+            color: #3e2a1f;
+            font-weight: 500;
+        }
+
+        @media (max-width: 550px) {
+            .timer-box { font-size: 1.7rem; letter-spacing: 3px; padding: 8px 14px; }
+            .cake-img { width: 220px; }
+            .window-content { padding: 25px 18px 35px; }
+            .swiper { height: 280px; }
+            .letter-card p { font-size: 1rem; }
+        }
+    
